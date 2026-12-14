@@ -1,23 +1,23 @@
 {
-  "generatedAtUtc": "2026-12-13 08:54:57 (台灣時間)",
+  "generatedAtUtc": "2026-12-14 08:45:12 (台灣時間)",
   "csvDir": "/home/lab602/NAS/new_csv",
   "categories": [
     {
       "key": "EPS_Beacon",
       "label": "EPS Beacon",
       "file": "EPS_Beacon.json",
-      "sourceCsv": "EPS_Beacon_20261212_2231.csv",
-      "rows": 3276,
+      "sourceCsv": "EPS_Beacon_20261214_0759.csv",
+      "rows": 3300,
       "columns": 30,
       "startTime": "2020-01-01 00:00:29",
-      "endTime": "2026-12-12 14:25:39"
+      "endTime": "2026-12-13 23:59:13"
     },
     {
       "key": "ADCS_1_Beacon",
       "label": "ADCS 1 Beacon",
       "file": "ADCS_1_Beacon.json",
-      "sourceCsv": "ADCS_1_Beacon_20261212_2231.csv",
-      "rows": 1744,
+      "sourceCsv": "ADCS_1_Beacon_20261214_0759.csv",
+      "rows": 1751,
       "columns": 48,
       "startTime": "2020-01-01 00:00:31",
       "endTime": "2026-12-09 22:59:53"
@@ -26,31 +26,31 @@
       "key": "ADCS_2_Beacon",
       "label": "ADCS 2 Beacon",
       "file": "ADCS_2_Beacon.json",
-      "sourceCsv": "ADCS_2_Beacon_20261212_2231.csv",
-      "rows": 1663,
+      "sourceCsv": "ADCS_2_Beacon_20261214_0759.csv",
+      "rows": 1670,
       "columns": 40,
       "startTime": "2026-05-02 13:19:50",
-      "endTime": "2026-12-12 14:17:33"
+      "endTime": "2026-12-13 23:49:58"
     },
     {
       "key": "ADCS_3_HIL_Beacon",
       "label": "ADCS 3 HIL Beacon",
       "file": "ADCS_3_HIL_Beacon.json",
-      "sourceCsv": "ADCS_3_HIL_Beacon_20261212_2231.csv",
-      "rows": 1707,
+      "sourceCsv": "ADCS_3_HIL_Beacon_20261214_0759.csv",
+      "rows": 1713,
       "columns": 24,
       "startTime": "2026-05-02 13:19:50",
-      "endTime": "2026-12-12 14:17:33"
+      "endTime": "2026-12-13 23:49:58"
     },
     {
       "key": "OBC_RST_Beacon",
       "label": "OBC RST Beacon",
       "file": "OBC_RST_Beacon.json",
-      "sourceCsv": "OBC_RST_Beacon_20261212_2231.csv",
-      "rows": 1072,
+      "sourceCsv": "OBC_RST_Beacon_20261213_2221.csv",
+      "rows": 1078,
       "columns": 24,
       "startTime": "2026-05-02 13:19:50",
-      "endTime": "2026-12-12 14:17:33"
+      "endTime": "2026-12-13 14:00:55"
     }
   ]
 }
