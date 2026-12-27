@@ -1,56 +1,56 @@
 {
-  "generatedAtUtc": "2026-12-26 08:59:36 (台灣時間)",
+  "generatedAtUtc": "2026-12-27 08:51:23 (台灣時間)",
   "csvDir": "/home/lab602/NAS/new_csv",
   "categories": [
     {
       "key": "EPS_Beacon",
       "label": "EPS Beacon",
       "file": "EPS_Beacon.json",
-      "sourceCsv": "EPS_Beacon_20261225_2150.csv",
-      "rows": 3483,
+      "sourceCsv": "EPS_Beacon_20261227_0129.csv",
+      "rows": 3485,
       "columns": 30,
       "startTime": "2020-01-01 00:00:29",
-      "endTime": "2026-12-25 13:48:31"
+      "endTime": "2026-12-26 17:17:33"
     },
     {
       "key": "ADCS_1_Beacon",
       "label": "ADCS 1 Beacon",
       "file": "ADCS_1_Beacon.json",
-      "sourceCsv": "ADCS_1_Beacon_20261225_2150.csv",
-      "rows": 1841,
+      "sourceCsv": "ADCS_1_Beacon_20261226_1419.csv",
+      "rows": 1844,
       "columns": 48,
       "startTime": "2020-01-01 00:00:31",
-      "endTime": "2026-12-23 14:21:04"
+      "endTime": "2026-12-26 06:17:09"
     },
     {
       "key": "ADCS_2_Beacon",
       "label": "ADCS 2 Beacon",
       "file": "ADCS_2_Beacon.json",
-      "sourceCsv": "ADCS_2_Beacon_20261225_1111.csv",
-      "rows": 1758,
+      "sourceCsv": "ADCS_2_Beacon_20261226_1419.csv",
+      "rows": 1759,
       "columns": 40,
       "startTime": "2026-05-02 13:19:50",
-      "endTime": "2026-12-25 02:57:46"
+      "endTime": "2026-12-26 06:14:31"
     },
     {
       "key": "ADCS_3_HIL_Beacon",
       "label": "ADCS 3 HIL Beacon",
       "file": "ADCS_3_HIL_Beacon.json",
-      "sourceCsv": "ADCS_3_HIL_Beacon_20261225_1111.csv",
-      "rows": 1801,
+      "sourceCsv": "ADCS_3_HIL_Beacon_20261226_1419.csv",
+      "rows": 1803,
       "columns": 24,
       "startTime": "2026-05-02 13:19:50",
-      "endTime": "2026-12-25 03:00:12"
+      "endTime": "2026-12-26 06:14:31"
     },
     {
       "key": "OBC_RST_Beacon",
       "label": "OBC RST Beacon",
       "file": "OBC_RST_Beacon.json",
-      "sourceCsv": "OBC_RST_Beacon_20261225_1111.csv",
-      "rows": 1136,
+      "sourceCsv": "OBC_RST_Beacon_20261227_0301.csv",
+      "rows": 1138,
       "columns": 24,
       "startTime": "2026-05-02 13:19:50",
-      "endTime": "2026-12-25 03:00:12"
+      "endTime": "2026-12-26 18:46:29"
     }
   ]
 }
